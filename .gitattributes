@@ -1,0 +1,4 @@
+Procfile linguist-vendored
+templates/index.html linguist-generated
+static/*.css linguist-language=CSS
+__pycache__/** linguist-generated
