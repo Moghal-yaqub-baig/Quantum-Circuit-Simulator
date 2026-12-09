@@ -233,3 +233,4 @@ quantum-circuit-sim/
 
 **Moghal Yaqub Baig**
 
+# Quantum-Circuit-Simulator
